@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoText - Onlayn Shifrlash Vositasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🔒 CryptoText</h2>
+        <p class="subtitle">Matnlaringizni xavfsiz sezar (Caesar Cipher) usulida shifrlang va shifrdan oching.</p>
+        
+        <textarea id="inputText" placeholder="Bu yerga matnni kiriting..."></textarea>
+        
+        <div class="controls">
+            <label for="shiftKey">Kalit (Siljish soni):</label>
+            <input type="number" id="shiftKey" value="3" min="1" max="25">
+        </div>
+
+        <div class="buttons">
+            <button id="encryptBtn" onclick="processText(true)">🔐 Shifrlash</button>
+            <button id="decryptBtn" onclick="processText(false)">🔓 Shifrdan ochish</button>
+        </div>
+
+        <h3>Natija:</h3>
+        <div class="result-box">
+            <textarea id="outputText" readonly placeholder="Natija bu yerda ko'rinadi..."></textarea>
+            <button id="copyBtn" onclick="copyToClipboard()">📋 Nusxalash</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
